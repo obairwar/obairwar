@@ -36,16 +36,6 @@ I build backend systems with Node.js, Express and MongoDB, and I am interested i
 * [Javascript_Pillars](https://github.com/obairwar/Javascript_Pillars): notes and practice code on scopes, closures, OOP and async JavaScript (callbacks, promises, async/await)
 * [DBMS / SQL](https://github.com/obairwar/sql): Database Management Systems concepts and SQL queries
 
-## Codeforces
-
-## Codeforces
-
-[![Codeforces](https://img.shields.io/badge/Codeforces-obairzahoor-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/obairzahoor)
-
-<a href="https://codeforces.com/profile/obairzahoor">
-  <img src="./assets/cf-heatmap.svg" alt="obairzahoor Codeforces heatmap" />
-</a>
-
 ## Education
 
 B.Tech, Computer Science (AI), Institute of Technology, Zakura Campus, University of Kashmir (2025 – 2029)
