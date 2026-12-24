@@ -38,13 +38,13 @@ I build backend systems with Node.js, Express and MongoDB, and I am interested i
 
 ## Codeforces
 
-[![Codeforces Profile](https://img.shields.io/badge/Codeforces-obairzahoor-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/obairzahoor)
+## Codeforces
 
-<p align="left">
-  <a href="https://codeforces.com/profile/obairzahoor">
-    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=obairzahoor&theme=github_dark" alt="obairzahoor's Codeforces stats" />
-  </a>
-</p>
+[![Codeforces](https://img.shields.io/badge/Codeforces-obairzahoor-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/obairzahoor)
+
+<a href="https://codeforces.com/profile/obairzahoor">
+  <img src="./assets/cf-heatmap.svg" alt="obairzahoor Codeforces heatmap" />
+</a>
 
 ## Education
 
